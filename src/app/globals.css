@@ -13,3 +13,35 @@ body {
   border: 1px solid #EDEAE1;
   padding: 1.5rem;
 }
+/* globals.css - MNTN-style tokens */
+:root {
+  --bg-cream: #F6F3EC;
+  --bg-card: #FFFFFF;
+  --ink: #1C1B18;        /* near-black text */
+  --ink-muted: #6B685F;  /* secondary text */
+  --accent: #45503A;     /* deep olive/forest — swap for your brand color */
+  --accent-soft: #DDE3D3;
+  --line: #E6E2D8;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+}
+
+body {
+  background: var(--bg-cream);
+  color: var(--ink);
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: "Fraunces", "Georgia", serif; /* the big serif headline look */
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+

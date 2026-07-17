@@ -12,3 +12,7 @@ export default function RootLayout({ children }) {
     </html>
   )
 }
+import { Fraunces, Inter } from 'next/font/google'
+
+const fraunces = Fraunces({ subsets: ['latin'], variable: '--font-display' })
+const inter = Inter({ subsets: ['latin'], variable: '--font-sans' })
